@@ -1,96 +1,94 @@
-<!-- Üst: Kırpılmış sinematik banner -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 1. HERO / ÜST MENÜ (WEB SİTESİ GİRİŞİ)       -->
+<!-- ═══════════════════════════════════════════ -->
 <div align="center">
-  <img src="https://github.com/fatmairmak1713/image/blob/main/toro%20inoue%20header.jpeg?raw=true" width="100%" alt="Toro Inoue Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:f781a4,100:c0caf5&height=140&section=header&text=Fₐₜₘₐ%20Iᵣₘₐₖ&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 </div>
 
-<h1 align="center">Fₐₜₘₐ Iᵣₘₐₖ</h1>
-
+<!-- Web Sitesi Üst Menü Çubuğu (Navbar) -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=D8B4E2&center=true&vCenter=true&width=480&lines=%5B+STATUS%3A+ONLINE+%5D+~+Fatma+Irmak's+Hub;%3E+Press+start+to+feed+the+cat...;%3E+Building+worlds+in+C%23%2C+Python+%26+Blender." alt="Status" />
+  <a href="#-oyun-vitrini"><img src="https://img.shields.io/badge/OYUNLAR-1a1b26?style=for-the-badge&logo=gamepad&logoColor=f781a4" /></a>
+  <a href="#-yetkinlikler"><img src="https://img.shields.io/badge/TEKNOLOJİLER-1a1b26?style=for-the-badge&logo=codeforces&logoColor=c0caf5" /></a>
+  <a href="https://github.com/Irmak1713"><img src="https://img.shields.io/badge/ESKİ_HESAP-1a1b26?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
 </div>
 
 <br/>
 
-<!-- Kişisel Vitrin: İki sütunlu sade tasarım -->
+<!-- Hareketli Ana Banner & Akan Yazı -->
+<div align="center">
+  <img src="https://github.com/fatmairmak1713/image/blob/main/toro%20inoue%20header.jpeg?raw=true" width="95%" style="border-radius: 15px;" alt="MasterHead"/>
+  <br/><br/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=700&size=24&duration=2500&pause=800&color=F781A4&center=true&vCenter=true&width=600&lines=YARATICI+KOD+%26+OYUN+DÜNYASI;TASARIM+%E2%80%A2+YAZILIM+%E2%80%A2+3D+ART;HOŞ+GELDİNİZ+~+AŞAĞI+KAYDIRIN+%E2%86%93" alt="Typing"/>
+</div>
+
+<br/><br/>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- 2. OYUN VİTRİNİ (YAN YANA KART GÖRÜNÜMÜ)    -->
+<!-- ═══════════════════════════════════════════ -->
+<h2 align="center" id="-oyun-vitrini">✨ OYUN VİTRİNİ ✨</h2>
+
 <table align="center" width="100%">
   <tr>
-    <td width="55%" valign="top">
-      <pre>
-┌──(fatmairmak@github)-[~]
-└─$ cat profile.json
-
-{
-  "name"    : "Fatma Irmak",
-  "focus"   : ["Game Dev", "Data", "3D Art"],
-  "archive" : "<a href="https://github.com/Irmak1713">Irmak1713</a>",
-  "mood"    : "coding with cats 🐾"
-}
-      </pre>
+    <td align="center" width="50%">
+      <br/>
+      <img src="https://github.com/fatmairmak1713/image/blob/main/indir.gif?raw=true" width="160" alt="Feed the Cat"/>
+      <h3>🐱 Feed the Cat</h3>
+      <p><sub>Acıkmış kediyi beslemeye hazır mısın?</sub></p>
+      <a href="https://Irmak1713.github.io/feed-the-cat">
+        <img src="https://img.shields.io/badge/▶_ŞİMDİ_OYNA-F781A4?style=for-the-badge&logoColor=white" />
+      </a>
+      <br/><br/>
     </td>
-    <td width="45%" align="center" valign="middle">
-      <img src="https://github.com/fatmairmak1713/fatmairmak1713/blob/main/indir.gif?raw=true" width="190" alt="Coding"/>
+    <td align="center" width="50%">
+      <br/>
+      <img src="https://github.com/fatmairmak1713/fatmairmak1713/blob/main/indir.gif?raw=true" width="160" alt="Catch the Stars"/>
+      <h3>🌌 Catch the Stars</h3>
+      <p><sub>Gökyüzünden düşen yıldızları topla!</sub></p>
+      <a href="https://irmak1713.github.io/catch-the-stars/">
+        <img src="https://img.shields.io/badge/▶_ŞİMDİ_OYNA-C0CAF5?style=for-the-badge&logoColor=1a1b26" />
+      </a>
+      <br/><br/>
     </td>
   </tr>
 </table>
 
-<!-- Oyun Arcade Bölümü -->
+<br/>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- 3. GÖRSEL ŞÖLEN & TEKNOLOJİ VİTRİNİ         -->
+<!-- ═══════════════════════════════════════════ -->
 <div align="center">
-  <br/>
-  <img src="https://github.com/fatmairmak1713/image/blob/main/indir%20(4).jpeg?raw=true" width="55%" alt="Arcade Banner"/>
-  <br/><br/>
-  <a href="https://Irmak1713.github.io/feed-the-cat">
-    <img src="https://img.shields.io/badge/▶_PLAY-Feed_the_Cat-181825?style=for-the-badge&labelColor=cba6f7&color=181825" alt="Feed the Cat"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://irmak1713.github.io/catch-the-stars/">
-    <img src="https://img.shields.io/badge/▶_PLAY-Catch_the_Stars-181825?style=for-the-badge&labelColor=f5c2e7&color=181825" alt="Catch the Stars"/>
-  </a>
+  <img src="https://github.com/fatmairmak1713/image/blob/main/indir%20(4).jpeg?raw=true" width="75%" alt="Visual"/>
 </div>
 
 <br/>
 
-<!-- Açılır-Kapanır (Dropdown) Gizli Çekmeceler -->
-<details>
-  <summary><b>⚙️ Inventory / Tech Stack (Tıkla & Aç)</b></summary>
-  <br/>
-  <table>
-    <tr>
-      <td><b>Core</b></td>
-      <td><code>C#</code> <code>Python</code> <code>Java</code> <code>JavaScript</code> <code>PHP</code> <code>HTML5</code> <code>MySQL</code></td>
-    </tr>
-    <tr>
-      <td><b>Data & HW</b></td>
-      <td><code>NumPy</code> <code>Pandas</code> <code>Arduino</code></td>
-    </tr>
-    <tr>
-      <td><b>Visual</b></td>
-      <td><code>Blender</code> <code>Adobe Photoshop</code> <code>Canva</code> <code>GitHub</code></td>
-    </tr>
-  </table>
-</details>
+<h2 align="center" id="-yetkinlikler">⚡ YETKİNLİKLER & ARAÇLAR</h2>
 
-<details>
-  <summary><b>📊 System Logs / Stats</b></summary>
-  <br/>
-  <div align="center">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=fatmairmak1713&show_icons=true&theme=catppuccin_mocha&hide_border=true&include_all_commits=true" alt="Stats"/>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatmairmak1713&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Langs"/>
-  </div>
-</details>
-
-<details>
-  <summary><b>🐾 Secret Room</b></summary>
-  <br/>
-  <div align="center">
-    <img src="https://github.com/fatmairmak1713/image/blob/main/indir.gif?raw=true" width="160" alt="Secret Cat"/>
-    <br/>
-    <sub>Önceki hesabım: <a href="https://github.com/Irmak1713">Irmak1713</a></sub>
-  </div>
-</details>
-
-<br/>
-
-<!-- Minimalist Alt Bilgi -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=fatmairmak1713&label=visitors&color=cba6f7&style=flat-square" alt="visitors"/>
+  <p>
+    <img src="https://skillicons.dev/icons?i=cs,python,java,js,php,html,mysql&theme=dark" alt="Core"/>
+  </p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=arduino,blender,ps,github&theme=dark" alt="Tools"/>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/NumPy-1a1b26?style=flat-square&logo=numpy&logoColor=4DABCF" />
+    <img src="https://img.shields.io/badge/Pandas-1a1b26?style=flat-square&logo=pandas&logoColor=E70488" />
+    <img src="https://img.shields.io/badge/Canva-1a1b26?style=flat-square&logo=canva&logoColor=00C4CC" />
+  </p>
+</div>
+
+<br/><br/>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- 4. ALT BİLGİ (FOOTER DALGASI)               -->
+<!-- ═══════════════════════════════════════════ -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=fatmairmak1713&label=ZİYARETÇİ&color=f781a4&style=for-the-badge" alt="Visitors"/>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:f781a4,100:c0caf5&height=120&section=footer" width="100%"/>
 </div>
