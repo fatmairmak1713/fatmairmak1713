@@ -1,94 +1,50 @@
-<!-- ═══════════════════════════════════════════ -->
-<!-- 1. HERO / ÜST MENÜ (WEB SİTESİ GİRİŞİ)       -->
-<!-- ═══════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:f781a4,100:c0caf5&height=140&section=header&text=Fₐₜₘₐ%20Iᵣₘₐₖ&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
-</div>
+![MasterHead](https://github.com/fatmairmak1713/image/blob/main/toro%20inoue%20header.jpeg?raw=true)
 
-<!-- Web Sitesi Üst Menü Çubuğu (Navbar) -->
-<div align="center">
-  <a href="#-oyun-vitrini"><img src="https://img.shields.io/badge/OYUNLAR-1a1b26?style=for-the-badge&logo=gamepad&logoColor=f781a4" /></a>
-  <a href="#-yetkinlikler"><img src="https://img.shields.io/badge/TEKNOLOJİLER-1a1b26?style=for-the-badge&logo=codeforces&logoColor=c0caf5" /></a>
-  <a href="https://github.com/Irmak1713"><img src="https://img.shields.io/badge/ESKİ_HESAP-1a1b26?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
-</div>
+<h1 align="center">Fₐₜₘₐ Iᵣₘₐₖ</h1>
 
-<br/>
 
-<!-- Hareketli Ana Banner & Akan Yazı -->
-<div align="center">
-  <img src="https://github.com/fatmairmak1713/image/blob/main/toro%20inoue%20header.jpeg?raw=true" width="95%" style="border-radius: 15px;" alt="MasterHead"/>
-  <br/><br/>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=700&size=24&duration=2500&pause=800&color=F781A4&center=true&vCenter=true&width=600&lines=YARATICI+KOD+%26+OYUN+DÜNYASI;TASARIM+%E2%80%A2+YAZILIM+%E2%80%A2+3D+ART;HOŞ+GELDİNİZ+~+AŞAĞI+KAYDIRIN+%E2%86%93" alt="Typing"/>
-</div>
 
-<br/><br/>
+ 
+![MasterHead](https://github.com/fatmairmak1713/image/blob/main/indir%20(4).jpeg?raw=true)
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 2. OYUN VİTRİNİ (YAN YANA KART GÖRÜNÜMÜ)    -->
-<!-- ═══════════════════════════════════════════ -->
-<h2 align="center" id="-oyun-vitrini">✨ OYUN VİTRİNİ ✨</h2>
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <br/>
-      <img src="https://github.com/fatmairmak1713/image/blob/main/indir.gif?raw=true" width="160" alt="Feed the Cat"/>
-      <h3>🐱 Feed the Cat</h3>
-      <p><sub>Acıkmış kediyi beslemeye hazır mısın?</sub></p>
-      <a href="https://Irmak1713.github.io/feed-the-cat">
-        <img src="https://img.shields.io/badge/▶_ŞİMDİ_OYNA-F781A4?style=for-the-badge&logoColor=white" />
-      </a>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%">
-      <br/>
-      <img src="https://github.com/fatmairmak1713/fatmairmak1713/blob/main/indir.gif?raw=true" width="160" alt="Catch the Stars"/>
-      <h3>🌌 Catch the Stars</h3>
-      <p><sub>Gökyüzünden düşen yıldızları topla!</sub></p>
-      <a href="https://irmak1713.github.io/catch-the-stars/">
-        <img src="https://img.shields.io/badge/▶_ŞİMDİ_OYNA-C0CAF5?style=for-the-badge&logoColor=1a1b26" />
-      </a>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
 
-<br/>
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 3. GÖRSEL ŞÖLEN & TEKNOLOJİ VİTRİNİ         -->
-<!-- ═══════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://github.com/fatmairmak1713/image/blob/main/indir%20(4).jpeg?raw=true" width="75%" alt="Visual"/>
-</div>
 
-<br/>
 
-<h2 align="center" id="-yetkinlikler">⚡ YETKİNLİKLER & ARAÇLAR</h2>
 
-<div align="center">
-  <p>
-    <img src="https://skillicons.dev/icons?i=cs,python,java,js,php,html,mysql&theme=dark" alt="Core"/>
-  </p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=arduino,blender,ps,github&theme=dark" alt="Tools"/>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/NumPy-1a1b26?style=flat-square&logo=numpy&logoColor=4DABCF" />
-    <img src="https://img.shields.io/badge/Pandas-1a1b26?style=flat-square&logo=pandas&logoColor=E70488" />
-    <img src="https://img.shields.io/badge/Canva-1a1b26?style=flat-square&logo=canva&logoColor=00C4CC" />
-  </p>
-</div>
+<h2>önceki hesabım:  </h2> [hesap](https://github.com/Irmak1713) <br>
 
-<br/><br/>
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 4. ALT BİLGİ (FOOTER DALGASI)               -->
-<!-- ═══════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=fatmairmak1713&label=ZİYARETÇİ&color=f781a4&style=for-the-badge" alt="Visitors"/>
-</div>
+<p align="left"> <img src="https://github.com/fatmairmak1713/image/blob/main/indir.gif?raw=true" alt="lrmak1713" /> </p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:f781a4,100:c0caf5&height=120&section=footer" width="100%"/>
-</div>
+
+
+
+<h3 align="left">İşlediğim Diller:</h3>
+
+
+<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+
+
+<img src="https://github.com/fatmairmak1713/fatmairmak1713/blob/main/indir.gif?raw=true" alt="Coding" width=200 height=200 align="right">
+
+
+
+🎮 KEDİMİ BESLEMEK İSTER MİYDİN? 👉 [Feed the Cat!](https://Irmak1713.github.io/feed-the-cat) 
+
+🌌 Gökyüzünden yıldız topla! ⭐🖱️ [Catch the Stars!](https://irmak1713.github.io/catch-the-stars/) 
+
+
+
+
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
+
+
+
+
+
+<hr>
+
+
+
